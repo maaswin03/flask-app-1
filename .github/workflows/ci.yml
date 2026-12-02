@@ -7,7 +7,7 @@ on:
 
 jobs:
   docker:
-    uses: maaswin03/flask-app/.github/workflows/docker-build.yml
+    uses: maaswin03/flask-app/.github/workflows/docker-build.yml@main
 
     with:
       image-name: 'maaswin02/flask-app-1'
